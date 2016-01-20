@@ -9,7 +9,9 @@ Welcome to the training_session wiki!
 * jes jes jes
   * jes jes jes
 
-![](https://openclipart.org/detail/1318/blue-earth)
+![](https://openclipart.org/image/300px/svg_to_png/1318/darkowl-blue-earth.png&disposition=attachment)
+
+[Tästä toiselle sivulle](tokasivu)
 
 <a href="https://openclipart.org/detail/1318/blue-earth"><img src="https://openclipart.org/download/1318/darkowl-blue-earth.svg" /></a>
 Lorem Ipsum Lorem Ipsum  Lorem IpsumLorem Ipsum Lorem Ipsum  vLorem Ipsum 
