@@ -11,9 +11,9 @@ Welcome to the training_session wiki!
 
 | eka | toka | kolmas | neljäs|
 | :--: | :--: | :--: | :--: |
+| terve | jorma | jarno | tuomas |
 | a | b | c | d |
-| a | b | c | d |
-| a | b | c | d |
+| kissa | koira | lehmä | pulu |
 | a | b | c | d |
 | a | b | c | d |
 
